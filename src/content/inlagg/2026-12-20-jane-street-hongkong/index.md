@@ -2,6 +2,7 @@
 title: '”Det här är helt galet”: Jane Streets charmoffensiv i Hongkong'
 date: 2026-12-03
 bilder:
+  - hongkong-12.webp
   - hongkong-01.webp
   - hongkong-02.webp
   - hongkong-03.webp
@@ -13,7 +14,6 @@ bilder:
   - hongkong-09.webp
   - hongkong-10.webp
   - hongkong-11.webp
-  - hongkong-12.webp
   - hongkong-13.webp
 videor:
   - hotellrummet-web.mp4
@@ -49,7 +49,7 @@ utkast: true
 
 Säg att du är student och på något sätt vill få in ännu en resa i schemat under ditt utbyte. Hur gör man, särskilt när man känner att spargrisen börjar bli lite tom? Ett sätt som fungerade för mig under utbytet var att söka en sommarpraktik på en stor kvantfirma i London som heter Jane Street (JS). Jag lägger till lite mer detaljer kring jobbet längst ner för den som är intresserad. Vid tidpunkten då jag skriver detta väntar jag fortfarande på slutbeskedet, som ska komma inom tre dagar efter totalt sex intervjuer över dem senaste två månaderna.
 
-OBS! Följande berättlse om Hongkongupplevelsen kan mycket väl beskrivas som att jag skryter. Läs på egen risk!
+OBS! Följande berättelse om Hongkongupplevelsen kan mycket väl beskrivas som att jag skryter. Läs på egen risk!
 
 Efter två virtuella intervjuer fick jag nämligen ett mejl om att det var dags för intervjuer på plats. Eftersom jag för tillfället befann mig i Seoul var Hongkong det närmaste kontoret. Så tisdagen den 1 december satt jag på ett betalt flyg på väg till ett betalt hotell i centrala Hongkong (bokstavligen kallat Central).
 
@@ -73,7 +73,7 @@ Jag bommar kort två gånger på vägen (navigering i HK är inte att leka med, 
 
 Som tur var verkade ingen annan än HR bry sig särskilt mycket om min försening under de följande tre intervjuerna. Jag hade genuint roligt när jag löste problemen som presenterades. Vid den tredje intervjun var jag dock skakig, och jag hade nog riktig tur att den var virtuell och med någon från Londonkontoret. Inom 24-timmar skickade de ett mail att jag hade kommit vidare till nästa intervju.
 
-Det var länge sedan jag kände mig så utmattad som när jag gick från deras kontor, som för övrigt var helt sjukt najs.
+Det var länge sedan jag kände mig så utmattad som när jag gick från deras kontor, som för övrigt var galet najs.
 
 Med JS-momentet avklarat var det bara turistande kvar. Jag mötte snabbt upp Hongkongarna (som vi träffade tidigare under Japanresan) för middag, där jag fick snacka av mig rejält och återställa psyket. Jag hade inte kunnat önska mig något bättre just då.
 
@@ -83,11 +83,11 @@ Denna blandning av kulturer är något jag fann fascinerande och väldigt roligt
 
 Torsdagen var min sista dag i Hongkong och den spenderades med att springa runt på alla turistattraktioner jag inte sett ännu: Star Ferry, Avenue of Stars, West Kowloon och Harbour City. Under tiden pluggade Hongkongarna lite, och sedan hängde jag med dem under kvällen. Jag fick väldigt många bra bilder den dagen.
 
-För att avsluta skulle jag beskriva Hongkong som ett asiatiskt London. Staden är extremt modern och fylld med folk som älskar att snacka och gärna gör det med främlingar (väldigt uppskattat som soloresenär). Denna atmosfär är det jag uppskattade mest med Hongkong och huvudanledningen till att jag skulle rekommendera staden till folk.
+För att avrunda skulle jag beskriva Hongkong som ett asiatiskt London. Staden är extremt modern och fylld med folk som älskar att snacka och gärna gör det med främlingar (väldigt uppskattat som soloresenär). Denna atmosfär är det jag uppskattade mest med Hongkong och huvudanledningen till att jag skulle rekommendera staden till folk.
 
 Maten är fantastisk och staden är supercool, men för mig var det denna energi när jag gick runt som gjorde starkast intryck. Var dock medveten om att staden, precis som London, är ganska dyr. Om hotellpriserna får ögonen att trilla ut kan man alltid ta tunnelbanan femtio minuter norrut till ett hostel i Louhu, Shenzhen...
 
-## Detaljer kring jobbet
+**Detaljer kring jobbet**
 
 Jane Street (JS) är en finansfirma som främst erbjuder likviditet till finansiella marknader. Väldigt förenklat innebär detta att företaget ställer både köp- och säljpriser på värdepapper.
 
