@@ -1,6 +1,6 @@
 ---
 title: 'Ett hem bland bergen: Höst och vardagsliv i Seoul'
-date: 2026-12-20
+date: 2026-11-30
 bilder:
   - hem-01.webp
   - hem-02.webp
@@ -39,8 +39,10 @@ platser:
   - namn: Namsan Tower
     karta: '{"type":"Point","coordinates":[126.98729,37.55237]}'
     datum: ''
-kommande: null
-utkast: true
+kommande:
+  text: …Hongkong?
+  till: 2026-12-27
+utkast: false
 ---
 
 Vi är vid den här tidpunkten väl inne i utbytets andra halva och Seoul har omvandlats från en resdestination i sig till ett hem, en hubb där man kan andas ut och vila upp sig inför nästa äventyr. Jag har nog aldrig känt mig så bekväm i ett annat land som jag gör i Seoul. Mina ambitioner att lära mig språket må ha misslyckats något brutalt men trots det lyckades en familjär vardag växa fram till den grad att jag kände mig välintegrerad i virveln som är Sydkorea.
