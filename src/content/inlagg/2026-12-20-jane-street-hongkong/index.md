@@ -70,7 +70,7 @@ platser:
 kommande:
   text: Shenzhen och skolavslutning
   till: 2026-12-30
-utkast: true
+utkast: false
 ---
 
 Säg att du är student och på något sätt vill få in ännu en resa i schemat under ditt utbyte. Hur gör man, särskilt när man känner att spargrisen börjar bli lite tom? Ett sätt som fungerade för mig under utbytet var att söka en sommarpraktik på en stor kvantfirma i London som heter Jane Street (JS). Jag kan glatt säga att vid tidpunkten jag skriver detta inlägg har jag nyligen fått beskedet att jag får jobbet! Jag lägger till lite mer detaljer längst ner för den som är intresserad.
