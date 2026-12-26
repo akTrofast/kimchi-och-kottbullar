@@ -15,9 +15,21 @@ bilder:
   - hongkong-10.webp
   - hongkong-11.webp
   - hongkong-13.webp
+  - hongkong-14.webp
+  - hongkong-15.webp
+  - hongkong-16.webp
+  - hongkong-17.webp
+  - hongkong-18.webp
+  - hongkong-19.webp
+  - hongkong-20.webp
+  - hongkong-21.webp
+  - hongkong-24.webp
+  - hongkong-25.webp
+  - hongkong-26.webp
 videor:
   - hotellrummet-web.mp4
   - central-ljusshow-web.mp4
+  - hastkapplopning-web.mp4
 platser:
   - namn: Central
     karta: '{"type":"Point","coordinates":[114.1597,22.2811]}'
@@ -41,13 +53,25 @@ platser:
     karta: '{"type":"Point","coordinates":[114.1578,22.3015]}'
     datum: ''
   - namn: Harbour City
-    karta: '{"type":"Point","coordinates":[114.1690,22.2960]}'
+    karta: '{"type":"Point","coordinates":[114.1680,22.2987]}'
+    datum: ''
+  - namn: Klocktornet i Tsim Sha Tsui
+    karta: '{"type":"Point","coordinates":[114.1696,22.2937]}'
+    datum: ''
+  - namn: One Dim Sum
+    karta: '{"type":"Point","coordinates":[114.1737,22.2983]}'
+    datum: ''
+  - namn: Lions Pavilion
+    karta: '{"type":"Point","coordinates":[114.1507,22.2714]}'
+    datum: ''
+  - namn: Dining Workshop
+    karta: '{"type":"Point","coordinates":[114.1540,22.2848]}'
     datum: ''
 kommande: null
 utkast: true
 ---
 
-Säg att du är student och på något sätt vill få in ännu en resa i schemat under ditt utbyte. Hur gör man, särskilt när man känner att spargrisen börjar bli lite tom? Ett sätt som fungerade för mig under utbytet var att söka en sommarpraktik på en stor kvantfirma i London som heter Jane Street (JS). Jag lägger till lite mer detaljer kring jobbet längst ner för den som är intresserad. Vid tidpunkten då jag skriver detta väntar jag fortfarande på slutbeskedet, som ska komma inom tre dagar efter totalt sex intervjuer över dem senaste två månaderna.
+Säg att du är student och på något sätt vill få in ännu en resa i schemat under ditt utbyte. Hur gör man, särskilt när man känner att spargrisen börjar bli lite tom? Ett sätt som fungerade för mig under utbytet var att söka en sommarpraktik på en stor kvantfirma i London som heter Jane Street (JS). Jag kan glatt säga att vid tidpunkten jag skriver detta inlägg har jag nyligen fått beskedet att jag får jobbet! Jag lägger till lite mer detaljer längst ner för den som är intresserad.
 
 OBS! Följande berättelse om Hongkongupplevelsen kan mycket väl beskrivas som att jag skryter. Läs på egen risk!
 
@@ -55,7 +79,7 @@ Efter två virtuella intervjuer fick jag nämligen ett mejl om att det var dags 
 
 Hade jag inte känt till en vän som haft samma upplevelse året innan hade jag antagligen stirrat på deras mejl i flera timmar innan jag trodde att det var sant. Denna gränsfall av förvirring fortsatte hela vägen: från att en taxichaufför med mitt namn på en skylt körde mig från flygplatsen till hotellet, till första gången jag gick in på mitt hotellrum och min första middag på den populäraste restaurangen i området (som JS också ersatte mig för), till min första promenad i Central. Det ser helt sjukt ut när de slår på alla projektorer och all belysning på kvällarna.
 
-Även mer än två veckor senare, när jag skriver detta, fylls jag av en märklig känsla av att jag har varit busig och tagit emot alldeles för värdefulla gåvor som egentligen borde ha tillfallit någon annan. Att beskriva JS charmoffensiv som ”potent” är en rejäl underdrift. 
+Även mer än två veckor senare, när jag skriver detta, fylls jag av en märklig känsla av att jag har varit busig och tagit emot alldeles för värdefulla gåvor som egentligen borde ha tillfallit någon annan. Att beskriva JS charmoffensiv som ”potent” är en rejäl underdrift.
 
 Naturligtvis kunde jag inte slappna av särskilt mycket, eftersom intervjuerna (som jag mer och mer började känna att jag VERKLIGEN ville klara) var schemalagda till onsdag eftermiddag.
 
@@ -91,10 +115,10 @@ Maten är fantastisk och staden är supercool, men för mig var det denna energi
 
 Jane Street (JS) är en finansfirma som främst erbjuder likviditet till finansiella marknader. Väldigt förenklat innebär detta att företaget ställer både köp- och säljpriser på värdepapper.
 
-Tänk dig exempelvis att en akties uppskattade värde är 100 dollar, men att köpare bara är villiga att betala 99,90$ medan säljare vill ha 100,10$. Jane Street kan då erbjuda sig att köpa aktien för 99,95 och sälja den för 100,05$. De lägger alltså köp- och säljpriser närmare det uppfattade ”riktiga” värdet på värdepappret, vilket gör det lättare för andra aktörer att genomföra affärer. Det är detta som kallas att erbjuda likviditet.
+Tänk dig exempelvis att en akties uppskattade värde är 100 dollar, men att köpare bara är villiga att betala 99,90$ medan säljare vill ha 100,10$. Jane Street kan då erbjuda sig att köpa aktien för 99,95$ och sälja den för 100,05$. De lägger alltså köp- och säljpriser närmare det uppfattade ”riktiga” värdet på värdepappret, vilket gör det lättare för andra aktörer att genomföra affärer. Det är detta som kallas att erbjuda likviditet.
 
 Till en början var JS en renodlad kvantfirma, vilket innebär att de drev denna operation genom algoritmbaserad handel via datorer. Med tiden har de diversifierat sig från aktier till obligationer, råvaror med mera samt gett sig in i flera närliggande verksamhetsområden.
 
-Rollen jag sökte kallas Product & Strategy, direktöversatt Produkt & Strategi. Jobbet går ut på att optimera befintliga verksamheter eller reda ut hur man kan etablera nya verksamheter (exempelvis om JS skulle börja handla med fysiska oljefat). I praktiken är det helt enkelt logisk problemlösning deluxe, där förkunskaper om finansiella marknader hjälper men är betydligt mindre viktiga än förmågan att sätta sig in i och navigera bland unika problem effektivt.
+Rollen jag sökte kallas Product & Strategy, direktöversatt Produkt & Strategi. Jobbet går ut på att optimera befintliga verksamheter eller reda ut hur man kan etablera nya verksamheter (exempelvis om JS skulle börja handla med fysiska oljefat). I praktiken mynnar det egentligen ner till projektledning och generell problemlösning, där förkunskaper om finansiella marknader hjälper men är betydligt mindre viktiga än förmågan att sätta sig in i och navigera unika problem effektivt och skapa framdrift inom projekten.
 
 Precis som med intervjuresan erbjuder JS flyg och boende för praktiken, som skulle äga rum under sommaren 2027.
