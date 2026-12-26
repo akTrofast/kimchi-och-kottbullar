@@ -67,7 +67,9 @@ platser:
   - namn: Dining Workshop
     karta: '{"type":"Point","coordinates":[114.1540,22.2848]}'
     datum: ''
-kommande: null
+kommande:
+  text: Shenzhen och skolavslutning
+  till: 2026-12-30
 utkast: true
 ---
 
@@ -77,13 +79,13 @@ OBS! Följande berättelse om Hongkongupplevelsen kan mycket väl beskrivas som 
 
 Efter två virtuella intervjuer fick jag nämligen ett mejl om att det var dags för intervjuer på plats. Eftersom jag för tillfället befann mig i Seoul var Hongkong det närmaste kontoret. Så tisdagen den 1 december satt jag på ett betalt flyg på väg till ett betalt hotell i centrala Hongkong (bokstavligen kallat Central).
 
-Hade jag inte känt till en vän som haft samma upplevelse året innan hade jag antagligen stirrat på deras mejl i flera timmar innan jag trodde att det var sant. Denna gränsfall av förvirring fortsatte hela vägen: från att en taxichaufför med mitt namn på en skylt körde mig från flygplatsen till hotellet, till första gången jag gick in på mitt hotellrum och min första middag på den populäraste restaurangen i området (som JS också ersatte mig för), till min första promenad i Central. Det ser helt sjukt ut när de slår på alla projektorer och all belysning på kvällarna.
+Hade jag inte känt till en vän som haft samma upplevelse året innan hade jag antagligen stirrat på deras mejl i flera timmar innan jag trodde att det var sant. Detta gränsfall till förvirring fortsatte hela vägen: från att en taxichaufför med mitt namn på en skylt körde mig från flygplatsen till hotellet, till första gången jag gick in på mitt hotellrum och min första middag på den populäraste restaurangen i området (som JS också ersatte mig för), till min första promenad i Central. Det ser helt sjukt ut när de slår på alla projektorer och all belysning på kvällarna.
 
 Även mer än två veckor senare, när jag skriver detta, fylls jag av en märklig känsla av att jag har varit busig och tagit emot alldeles för värdefulla gåvor som egentligen borde ha tillfallit någon annan. Att beskriva JS charmoffensiv som ”potent” är en rejäl underdrift.
 
 Naturligtvis kunde jag inte slappna av särskilt mycket, eftersom intervjuerna (som jag mer och mer började känna att jag VERKLIGEN ville klara) var schemalagda till onsdag eftermiddag.
 
-Nu kommer vi till en komisk del som jag direkt insåg att jag skulle skämta om länge i mitt liv. Faktum är att jag inte kan hålla mig från att le nu när jag skriver om det. På onsdag förmiddag bestämmer jag mig i min rastlöshet för att ta mig till en av stadens främsta sevärdheter, Peak Tram, som tar en upp till turistattraktionen Victoria Peak. Det är en utsiktspunkt på Hong Kong Island med bra vy över hela staden.
+Nu kommer vi till en komisk del som jag direkt insåg att jag skulle skämta om länge i mitt liv. Faktum är att jag inte kan hålla mig från att le nu när jag skriver om det. På onsdag förmiddag bestämmer jag mig i min rastlöshet för att ta mig till en av stadens främsta sevärdheter, Peak Tram, som tar med en upp till turistattraktionen Victoria Peak. Det är en utsiktspunkt på Hong Kong Island med bra vy över hela staden.
 
 Detta var nog min favoritaktivitet under mina ungefär tre dagar i Hongkong. Faktum är att jag gjorde det en gång till med ett par vänner som gjorde sitt utbyte i Hongkong, bara någon dag senare.
 
@@ -95,7 +97,7 @@ Jag bommar kort två gånger på vägen (navigering i HK är inte att leka med, 
 
 ”Jag var girig och tog mig upp på ett berg.”
 
-Som tur var verkade ingen annan än HR bry sig särskilt mycket om min försening under de följande tre intervjuerna. Jag hade genuint roligt när jag löste problemen som presenterades. Vid den tredje intervjun var jag dock skakig, och jag hade nog riktig tur att den var virtuell och med någon från Londonkontoret. Inom 24-timmar skickade de ett mail att jag hade kommit vidare till nästa intervju.
+Som tur var verkade ingen annan än HR bry sig särskilt mycket om min försening under de följande tre intervjuerna. Jag hade genuint roligt när jag löste problemen som presenterades. Vid den tredje intervjun var jag dock skakig, och jag hade nog riktig tur att den var virtuell och med någon från Londonkontoret. Inom 24 timmar skickade de ett mail att jag hade kommit vidare till nästa intervju.
 
 Det var länge sedan jag kände mig så utmattad som när jag gick från deras kontor, som för övrigt var galet najs.
 
@@ -109,7 +111,7 @@ Torsdagen var min sista dag i Hongkong och den spenderades med att springa runt 
 
 För att avrunda skulle jag beskriva Hongkong som ett asiatiskt London. Staden är extremt modern och fylld med folk som älskar att snacka och gärna gör det med främlingar (väldigt uppskattat som soloresenär). Denna atmosfär är det jag uppskattade mest med Hongkong och huvudanledningen till att jag skulle rekommendera staden till folk.
 
-Maten är fantastisk och staden är supercool, men för mig var det denna energi när jag gick runt som gjorde starkast intryck. Var dock medveten om att staden, precis som London, är ganska dyr. Om hotellpriserna får ögonen att trilla ut kan man alltid ta tunnelbanan femtio minuter norrut till ett hostel i Louhu, Shenzhen...
+Maten är fantastisk och staden är supercool, men för mig var det denna energi när jag gick runt som gjorde starkast intryck. Var dock medveten om att staden, precis som London, är ganska dyr. Om hotellpriserna får ögonen att trilla ut kan man alltid ta tunnelbanan femtio minuter norrut till ett hostel i Luohu, Shenzhen...
 
 **Detaljer kring jobbet**
 
@@ -119,6 +121,6 @@ Tänk dig exempelvis att en akties uppskattade värde är 100 dollar, men att k�
 
 Till en början var JS en renodlad kvantfirma, vilket innebär att de drev denna operation genom algoritmbaserad handel via datorer. Med tiden har de diversifierat sig från aktier till obligationer, råvaror med mera samt gett sig in i flera närliggande verksamhetsområden.
 
-Rollen jag sökte kallas Product & Strategy, direktöversatt Produkt & Strategi. Jobbet går ut på att optimera befintliga verksamheter eller reda ut hur man kan etablera nya verksamheter (exempelvis om JS skulle börja handla med fysiska oljefat). I praktiken mynnar det egentligen ner till projektledning och generell problemlösning, där förkunskaper om finansiella marknader hjälper men är betydligt mindre viktiga än förmågan att sätta sig in i och navigera unika problem effektivt och skapa framdrift inom projekten.
+Rollen jag sökte kallas Product & Strategy, direktöversatt Produkt & Strategi. Jobbet går ut på att optimera befintliga verksamheter eller reda ut hur man kan etablera nya verksamheter (exempelvis om JS skulle börja handla med fysiska oljefat). I praktiken handlar det främst om projektledning och generell problemlösning, där förkunskaper om finansiella marknader hjälper men är betydligt mindre viktiga än förmågan att sätta sig in i och navigera unika problem effektivt och skapa framdrift inom projekten.
 
-Precis som med intervjuresan erbjuder JS flyg och boende för praktiken, som skulle äga rum under sommaren 2027.
+Precis som med intervjuresan erbjuder JS flyg och boende för praktiken, som skulle äga rum under sommaren 2027. Jag kan inte beskriva hur nöjd jag är över att JS, som jag tidigare trott hade standarder jag inte uppfyller, vill anställa mig.
