@@ -1,5 +1,5 @@
 ---
-title: En alien i Shenzhen
+title: Som en alien i Shenzhen
 date: 2026-12-06
 bilder:
   - shenzhen-19.webp
