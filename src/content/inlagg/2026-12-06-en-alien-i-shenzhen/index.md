@@ -2,6 +2,7 @@
 title: En alien i Shenzhen
 date: 2026-12-06
 bilder:
+  - shenzhen-19.webp
   - shenzhen-01.webp
   - shenzhen-02.webp
   - shenzhen-03.webp
@@ -18,7 +19,6 @@ bilder:
   - shenzhen-16.webp
   - shenzhen-17.webp
   - shenzhen-18.webp
-  - shenzhen-19.webp
   - shenzhen-20.webp
   - shenzhen-21.webp
   - shenzhen-22.webp
