@@ -64,17 +64,18 @@ platser:
     karta: '{"type":"Point","coordinates":[113.9173,22.3126]}'
     datum: ''
 kommande:
-  text: Skolavslutning i Seoul
-utkast: true
+  text: Avtackning i Seoul
+  till: ''
+utkast: false
 ---
 
-När jag skulle åka till Asien fick jag höra flera gånger av några av mina vänner "du kommer sticka ut så mycket där borta med ditt blonda hår, alla kommer kolla på dig som en alien när du går runt haha". Jag tänkte egentligen inte jättemycket på det men det visade sig att alla eventuella förhågor jag kunnat ha inte var relevanta. Ingen i vare sig Sydkorea, Shanghai eller Japan, för att inte tala om Hongkong, reagerade på mitt utseende alls.
+När jag skulle åka till Asien fick jag höra flera gånger av några av mina vänner "du kommer sticka ut så mycket där borta med ditt blonda hår, alla kommer kolla på dig som en alien när du går runt haha". Jag tänkte egentligen inte jättemycket på det och det visade sig att alla eventuella farhågor jag kunnat ha inte var relevanta. Ingen i vare sig Sydkorea, Shanghai eller Japan, för att inte tala om Hongkong, reagerade på mitt utseende alls.
 
 Det vände fullkomligt när jag anlände till Shenzhen, där kan jag säga att mina vänner hade helt rätt. I Shenzhen beskådade jag inte bara sevärdheter, jag blev en sevärdhet själv.
 
-Det är en märklig upplevelse, stundvis lite lustig och stundvis lite irriterande. Det blev snabbt en vana att göra narr av situationen när någon stirrade överdrivet länge. Tyvärr drog jag dock tillslut slutsatsen att det medför en oneklig känsla att man inte tillhör denna plats samt att det är ganska utmattande.
+Det är en märklig upplevelse, stundvis lite lustig och stundvis lite irriterande. Det blev snabbt en vana att göra narr av situationen när någon stirrade överdrivet länge. Tyvärr drog jag dock tillslut slutsatsen att det medför en känsla att man inte tillhör denna plats samt att det är ganska utmattande.
 
-Känslan av att jag var en alien förstärktes ganska markant av min hostelupplevelse. Att inte kunna kommunicera med någon på boendet samtidigt som alla kollar konstigt på dig bidrar inte riktigt till en känsla av säkerhet när man måste ha delar av sitt bagage på allmän yta (det var onekligen bristfälligt med förvaringsskåp där, vilket jag tack o lov haft bättre tur med på andra hostel i efterhand).
+Känslan av att jag var en alien förstärktes ganska markant av min hostelupplevelse. Att inte kunna kommunicera med någon på boendet samtidigt som alla kollar konstigt på dig bidrar inte riktigt till en känsla av säkerhet när man måste ha delar av sitt bagage på allmän yta (det var bristfälligt med förvaringsskåp där, vilket jag tack o lov haft bättre tur med på andra hostel i efterhand).
 
 Jag tror att det var denna känsla tillsammans med boendesituationen som, spoiler, gjorde hela upplevelsen till lite av en miss för mig. Med det sagt fanns det flera highlights även på detta äventyr.
 
@@ -84,10 +85,12 @@ Så vid ankomst drar jag upp ChatGPT (för Google Maps fungerar inte i majoritet
 
 Medan jag sitter där och skrattar tillsammans med min polare om att jag är helt ensam och lost i Kina efter midnatt rullar en grabb fram till mig på sin elscooter (som staden för övrigt är HELT fylld av). Han kan ingen engelska och jag kan ingen kinesiska men vi får det att funka ändå och jag förklarar att jag letar efter mitt hostel. Det som följer är ett äventyr där han får fram nya adresser gång på gång och kör mig tillsammans med min resväska till dem, sökande efter hostelet. Efter tre försök, där jag ska erkänna att jag var nära att acceptera att jag hade blivit scammad efter de första två, kommer vi faktiskt fram till 'the promised land'.
 
-Jag vet inte om jag någonsin har fått sådan hjälp av en fullkomlig främling i mitt liv, den här grabben räddade mig verkligen helt från att sova på gatan den natten. Jag tackar honom med hela mitt hjärta och försöker betala honom åtminstone lite för all hjälp men han vägrar ta emot min WeChat-betalning. Vilken absolut legend.
+Jag vet inte om jag någonsin har fått sådan hjälp av en fullkomlig främling i mitt liv, den här grabben räddade mig verkligen helt från att sova på gatan den natten. Jag tackar honom med hela mitt hjärta och försöker betala honom åtminstone lite för all hjälp men han vägrar ta emot min WeChat-betalning. Hans agerande var rent av inspirerande, vilken absolut legend.
 
-Utöver detta äventyr så levde Shenzhen onekligen upp till förväntningarna angående infrastruktur och mat. Staden är extremt modern med många coola sevärdheter och innehar alla de fantastiska smakerna och texturerna som Kinas kök erbjuder. Jag saknade dock Shanghais sopp-dumplings med krispig botten och drömmer fortfarande om dem ibland...
+Utöver detta äventyr så levde Shenzhen gediget upp till förväntningarna angående infrastruktur och mat. Staden är extremt modern med många coola sevärdheter och innehar alla de fantastiska smakerna och texturerna som Kinas kök erbjuder. Jag saknade dock Shanghais sopp-dumplings med krispig botten och drömmer fortfarande om dem ibland...
 
 För att avsluta besöket anslöt sig Hongkongarna för en dag med sightseeing, rooftopbarer och, främst av allt, en 24-timmars spaupplevelse (som kan ha blivit något närmare 12h för mig som behövde börja dra mig mot Hongkongs flygplats tidigt). Spaupplevelsen var i princip exakt som den tenderar att marknadsföras - goa bassänger av varierande värme inklusive kallbad och bastu, mat- och fruktbufféer, enorma fotöljer för att sova i och biljardrum etc. för underhållning. Självklart hittade vi trots alla dessa alternativ gott om tid för lite Babushka, ett kortspel introducerat av Hongkongarna som man kan ha blivit något besatt av sedan Japanresan.
 
-Jag var väldigt tacksam till Hongkongarna som anslöt sig även i Shenzhen, de är så himla sköna och det var riktigt svårt att bryta sig ifrån dem på spat. Det var därför med nöd och näppe jag hann tillbaka i tid för att checka ut från mitt hostel.
+Jag var väldigt tacksam till Hongkongarna som anslöt sig även i Shenzhen, de är så himla sköna och det var riktigt svårt att bryta sig ifrån dem på spat. Det var därför med nöd och näppe jag hann tillbaka i tid för att checka ut från mitt hostel. 
+
+Jag kan glatt säga att även denna lite mer tradiga resa slutade på en minnesvärd höjdpunkt.
