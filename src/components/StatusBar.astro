@@ -1,8 +1,9 @@
 ---
 // Raden under toppbilden på startsidan:
-//  • Dagräknare ("Dag 34 i Korea") räknad från ankomstdatum i Inställningar.
+//  • Dagräknare ("Dag 34 i Korea"): från ankomstdatum i Inställningar till det
+//    senaste inläggets datum (följer alltså bloggen, inte dagens datum).
 //  • "Kommande veckan" från det senaste inlägget som har fältet ifyllt.
-// Båda räknas om i besökarens webbläsare, så de stämmer även när det gått
+// Den räknas om i besökarens webbläsare, så den stämmer även när det gått
 // dagar sedan senaste publicering. "Kommande veckan" döljs automatiskt när
 // "Visa till och med"-datumet har passerat.
 import settings from '../data/installningar.json';
@@ -14,7 +15,9 @@ const { posts } = Astro.props;
 const DAY = 86400000;
 const today = new Date();
 const ankomst = settings.ankomst ? new Date(settings.ankomst) : null;
-const dayN = ankomst ? Math.max(1, Math.floor((today.valueOf() - ankomst.valueOf()) / DAY) + 1) : null;
+// posts är sorterade nyast först. Utan inlägg används dagens datum.
+const raknaTill = posts[0]?.data.date ?? today;
+const dayN = ankomst ? Math.max(1, Math.floor((raknaTill.valueOf() - ankomst.valueOf()) / DAY) + 1) : null;
 
 const withKommande = posts.find((p) => p.data.kommande?.text);
 const kommande = withKommande?.data.kommande;
@@ -28,7 +31,7 @@ const showKommande = kommande?.text && till && till.valueOf() + DAY > today.valu
   <div class="status">
     {
       dayN && (
-        <span class="day" data-ankomst={settings.ankomst} data-hemkomst={settings.hemkomst || undefined} data-mall={settings.dagraknare}>
+        <span class="day" data-ankomst={settings.ankomst} data-hemkomst={settings.hemkomst || undefined}>
           {settings.dagraknare.replace('{n}', String(dayN))}
         </span>
       )
@@ -54,9 +57,6 @@ const showKommande = kommande?.text && till && till.valueOf() + DAY > today.valu
     if (end && now > end + DAY) {
       const total = Math.floor((end - start) / DAY) + 1;
       day.textContent = `${total} dagar i Asien – nu hemma igen`;
-    } else {
-      const n = Math.max(1, Math.floor((now - start) / DAY) + 1);
-      day.textContent = (day.dataset.mall || 'Dag {n}').replace('{n}', String(n));
     }
   }
   const k = document.querySelector<HTMLElement>('[data-till]');

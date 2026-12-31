@@ -24,7 +24,8 @@ Alexanders utbytesblogg från Seoul (hösten 2026). Svenska, publik, ingen inlog
 - Karta: Leaflet + OpenStreetMap-tiles (ingen nyckel). Platser anges per inlägg (`platser`, GeoJSON-punkt).
   `src/lib/places.ts` slår ihop platser med samma namn eller inom 500 m till en nål; popupen listar
   förhandsvisningar av alla inlägg kopplade till platsen. `/karta/#plats-<namn>` öppnar en viss plats.
-- "Kommande veckan" + dagräknare: `src/components/StatusBar.astro`, räknas om i webbläsaren.
+- "Kommande veckan" + dagräknare: `src/components/StatusBar.astro`. Dagräknaren går från `ankomst` till senaste
+  inläggets datum (inte dagens datum); "Kommande veckan" räknas om i webbläsaren.
 - Inställningar som ägaren kan ändra: `src/data/installningar.json` (redigeras i CMS:et).
 
 ## Kommandon
