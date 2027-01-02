@@ -1,7 +1,8 @@
 ---
-title: 'Ett helt liv på en termin: Avtackning i Seoul'
+title: Emotionell avtackning i Seoul
 date: 2026-12-17
 bilder:
+  - avtackning-14.webp
   - avtackning-01.webp
   - avtackning-02.webp
   - avtackning-03.webp
@@ -15,7 +16,6 @@ bilder:
   - avtackning-11.webp
   - avtackning-12.webp
   - avtackning-13.webp
-  - avtackning-14.webp
   - avtackning-15.webp
   - avtackning-16.webp
 videor:
@@ -37,14 +37,14 @@ platser:
     karta: '{"type":"Point","coordinates":[126.97798,37.56921]}'
     datum: ''
 kommande:
-  text: The grand finale
+  text: The grands finale
   till: ''
-utkast: true
+utkast: false
 ---
 
 Med endast ca två veckor kvar i Seoul, där majoriteten av tiden lades på att förbereda sig inför tentorna, var det egentligen inte jättemycket material för denna period. Trots de få "fotovärda" sammanhang som inföll lämnade denna period ett starkt, ihärdigt intryck.
 
-I mitt liv hittills har få saker varit så temporära, så kortvariga som ens liv i Seoul var. För det var verkligen ett helt liv man hade där tillslut. Plugg som fyllde vardagen, vänner man kämpade igenom det med och hängde med efteråt, volleybollen jag o Danne såg fram emot så himla mycket varje vecka (ja, vi hittade i slutändan att det spelades volleyboll på väldigt hög nivå tre gånger i veckan på campus, vilket vi naturligtvis blev överlyckliga över) - allt fanns där. Okej, kanske inte allt. Alla i vår vängrupp var fullkomligt enade om att vi saknade våra tidigare hem och att det var dags att återvända. Men väldigt mycket fanns där, och det var i slutändan en fantastisk tillvaro.
+I mitt liv hittills har få saker varit så temporära, så kortvariga som ens liv i Seoul var. För det var verkligen ett helt liv man hade där tillslut. Plugg som fyllde vardagen, vänner man kämpade igenom det med och hängde med efteråt, volleybollen vi såg fram emot så orimligt mycket varje vecka (ja, vi hittade i slutändan att det spelades volleyboll på väldigt hög nivå tre gånger i veckan på campus, vilket vi naturligtvis blev överlyckliga över) - allt fanns där. Okej, kanske inte allt. Alla i vår vängrupp var fullkomligt enade om att vi saknade våra hemland och att det var dags att återvända. Men väldigt mycket fanns där, och det var i sin helhet  en fantastisk tillvaro.
 
 Med denna underliggande känsla så blev slutet rentav sentimentalt. Direkt efter tentorna men också lite under tiden som de fortlöpte så hängde vi alla så mycket som det bara gick. Det kunde vara allt från att äntligen undersöka alla våningar i bibblan till att se en julshow i stan till att helt enkelt sätta sig på en bar och snacka. Även om vi hade hängt under hela terminen kändes dessa sista aktiviteter och utgångar speciellt meningsfulla. Det är verkligen sant att man inte känner vad man har förrän det börjar försvinna.
 
@@ -56,4 +56,6 @@ Förhoppningsvis kan jag bli någon som, med denna insikt om hur värdefulla sam
 
 Min intuition säger mig att det är rätt väg och att jag kommer att leva ett lyckligare liv om jag kan fullfölja det.
 
-Parallelt med detta sentiment kvarstår det faktum att ingen i vår vängrupp har dött och alla av oss har omvandlats till hypermobila karaktärer efter utbytet. Kan bekräfta att det redan finns flera reseidéer i gruppchatten - vi kommer att ses igen.
+Parallellt  med detta sentiment kvarstår det dock faktum att ingen i vår vängrupp har dött och alla av oss har omvandlats till hypermobila karaktärer efter utbytet. 
+
+Kan bekräfta att det redan finns flera reseidéer i gruppchatten - vi kommer att ses igen.
